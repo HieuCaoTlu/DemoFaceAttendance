@@ -1,3 +1,8 @@
+### 0. Tải dự án về:
+- Đảm bảo máy có sẵn Visual Studio Code và Git
+- Gõ ở Terminal: `git clone https://github.com/HieuCaoTlu/DemoFaceAttendance.git`
+- Đi vào trong thư mục `cd .\DemoFaceAttendance`
+
 ### 1. Cài môi trường trên Windows
 - Cài đặt uv - trình quản lý thư viện Python hiện đại:
 + Mở Powershell lên, gõ: `irm https://astral.sh/uv/install.ps1 | iex`
@@ -8,13 +13,13 @@
 ### 2. Khởi tạo dự án
 + Cài python 3.10: `uv python install 3.10`
 + Khởi tạo môi trường ảo: `uv venv --python 3.10`
-+ Kích hoạt môi trường ảo: `.venv\Scripts\activate`
++ Kích hoạt môi trường ảo: `.venv\Scripts\activate` (kích hoạt xong sẽ thấy có dấu mở ngoặc tên dự án ở con trỏ Terminal)
 + Những lần mở dự án sau cũng sẽ xài lệnh trên để kích hoạt môi trường ảo
 + Cài đặt thư viện: `uv sync`
 
 ### 3. Chạy ứng dụng lần sau:
-+ `.venv\Scripts\activate `
-+ `python app.py`
++ `.venv\Scripts\activate ` (nếu đã kích hoạt thì không cần chạy)
++ `python app.py` (lần đầu khởi động thì sẽ mất thời gian 1 chút, những lần sau sẽ nhanh hơn)
 
 ### 4. Công nghệ sử dụng
 - PyQt: Vẽ lên phần mềm desktop Python
